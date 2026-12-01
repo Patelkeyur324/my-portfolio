@@ -28,8 +28,8 @@ function App() {
         theme={theme}
         toggleTheme={() => setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'))}
       />
+      <HeroSection />
       <div className="max-w-6xl mx-auto px-6">
-        <HeroSection />
         <FeatureSection id="skills" />
         <Workflow id="process" />
         <Testimonials id="projects" />

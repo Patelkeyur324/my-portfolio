@@ -9,7 +9,7 @@ const Footer = () => {
   ];
 
   return (
-    <footer id="contact" className="mt-24 border-t border-neutral-300 pt-16 pb-10 dark:border-neutral-800">
+    <footer id="contact" className="mt-16 border-t border-neutral-300 pt-16 pb-10 dark:border-neutral-800">
       {/* Contact CTA */}
       <motion.div
         className="text-center mb-14"
@@ -18,7 +18,7 @@ const Footer = () => {
         transition={{ duration: 0.7 }}
         viewport={{ once: true }}
       >
-        <span className="inline-block bg-orange-500/10 text-orange-400 border border-orange-500/20 rounded-full px-4 py-1 text-sm font-medium uppercase tracking-widest mb-5">
+        <span className="inline-block bg-brand/10 text-brand-dark dark:text-brand-light border border-brand/25 rounded-full px-4 py-1 text-sm font-medium uppercase tracking-widest mb-5">
           Contact
         </span>
         <div className="overflow-hidden">
@@ -30,7 +30,7 @@ const Footer = () => {
             viewport={{ once: false, amount: 0.5 }}
           >
             Let's build something{" "}
-            <span className="bg-gradient-to-r from-orange-400 to-red-500 text-transparent bg-clip-text">
+            <span className="bg-gradient-to-r from-brand-dark to-brand dark:from-brand-glow dark:to-brand text-transparent bg-clip-text">
               together
             </span>
           </motion.h2>
@@ -54,8 +54,8 @@ const Footer = () => {
         >
           <motion.a
             href="mailto:keyurpatel322004@gmail.com"
-            className="inline-flex items-center gap-2 bg-gradient-to-r from-orange-500 to-orange-700 py-3 px-8 rounded-md font-semibold text-white"
-            whileHover={{ scale: 1.05, boxShadow: "0px 0px 20px rgba(249, 115, 22, 0.6)" }}
+            className="inline-flex items-center gap-2 bg-gradient-to-r from-brand-bright to-brand py-3 px-8 rounded-md font-semibold text-brand-abyss"
+            whileHover={{ scale: 1.05, boxShadow: "0px 0px 24px rgba(0, 201, 195, 0.45)" }}
             whileTap={{ scale: 0.97 }}
             transition={{ type: "spring", stiffness: 300 }}
           >
@@ -66,8 +66,8 @@ const Footer = () => {
 
           <motion.a
             href="tel:+917859892741"
-            className="inline-flex items-center gap-2 border border-neutral-300 py-3 px-8 rounded-md font-semibold text-neutral-700 dark:border-neutral-600 dark:text-neutral-300"
-            whileHover={{ scale: 1.05, boxShadow: "0px 0px 20px rgba(255, 255, 255, 0.15)" }}
+            className="inline-flex items-center gap-2 border border-neutral-300 py-3 px-8 rounded-md font-semibold text-neutral-700 hover:border-brand-dark hover:text-brand-dark transition-colors duration-200 dark:border-neutral-600 dark:text-neutral-300 dark:hover:border-brand-bright dark:hover:text-brand"
+            whileHover={{ scale: 1.05, boxShadow: "0px 0px 20px rgba(0, 201, 195, 0.15)" }}
             whileTap={{ scale: 0.97 }}
             transition={{ type: "spring", stiffness: 300 }}
           >
@@ -89,12 +89,12 @@ const Footer = () => {
 
         {/* Contact info */}
         <div className="flex flex-wrap items-center justify-center gap-2 text-sm text-neutral-500">
-          <a href="mailto:keyurpatel322004@gmail.com" className="hover:text-orange-400 transition-colors duration-200 flex items-center gap-1">
+          <a href="mailto:keyurpatel322004@gmail.com" className="hover:text-brand-dark dark:hover:text-brand transition-colors duration-200 flex items-center gap-1">
             <Mail size={14} />
             keyurpatel322004@gmail.com
           </a>
           <span className="hidden sm:block">|</span>
-          <a href="tel:+917859892741" className="hover:text-orange-400 transition-colors duration-200 flex items-center gap-1">
+          <a href="tel:+917859892741" className="hover:text-brand-dark dark:hover:text-brand transition-colors duration-200 flex items-center gap-1">
             <Phone size={14} />
             +91 78598 92741
           </a>
@@ -107,7 +107,7 @@ const Footer = () => {
               key={i}
               href={link.href}
               aria-label={link.label}
-              className="w-9 h-9 flex items-center justify-center rounded-lg border border-neutral-300 text-neutral-600 hover:border-orange-500 hover:text-orange-400 transition-all duration-200 dark:border-neutral-700 dark:text-neutral-400"
+              className="w-9 h-9 flex items-center justify-center rounded-lg border border-neutral-300 text-neutral-600 hover:border-brand-dark hover:text-brand-dark transition-all duration-200 dark:border-neutral-700 dark:text-neutral-400 dark:hover:border-brand-bright dark:hover:text-brand"
             >
               {link.icon}
             </a>

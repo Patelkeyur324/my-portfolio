@@ -8,6 +8,9 @@ import {
   Search,
   Package,
 } from "lucide-react";
+import chatterlyImg from "../assets/Projects/chatterly.png";
+import fileConverterImg from "../assets/Projects/fileconverter.png";
+import portfolioImg from "../assets/Projects/portfollio.png";
 
 export const navItems = [
   { label: "Skills", href: "#skills" },
@@ -153,5 +156,29 @@ export const projects = [
     githubUrl: "https://github.com/Patelkeyur324/Animal-Healthcare",
     featured: false,
     livedemo: false,
+  },
+];
+
+export const projectGalleryImages = [
+  {
+    src: fileConverterImg,
+    alt: "File-Converter-Tool website preview",
+    title: "File-Converter-Tool",
+    subtitle: "Next.js • TypeScript • Tailwind",
+    liveUrl: "https://file-converter-tool-main.vercel.app",
+  },
+  {
+    src: portfolioImg,
+    alt: "Developer Portfolio website preview",
+    title: "Developer Portfolio",
+    subtitle: "React • Tailwind • Framer Motion",
+    liveUrl: "https://keyur-patel-portfolio.vercel.app",
+  },
+  {
+    src: chatterlyImg,
+    alt: "Real-Time Chat App website preview",
+    title: "Real-Time Chat App",
+    subtitle: "React • Socket.io • MongoDB",
+    liveUrl: "https://react-chat-app-chatterly.vercel.app/",
   },
 ];

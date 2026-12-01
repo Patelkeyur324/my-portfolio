@@ -7,7 +7,7 @@ const Workflow = ({ id }) => {
             {/* Header */}
             <div className="text-center mb-16">
                 <motion.span
-                    className="inline-block bg-orange-500/10 text-orange-400 border border-orange-500/20 rounded-full px-4 py-1 text-sm font-medium uppercase tracking-widest mb-4"
+                    className="inline-block bg-brand/10 text-brand-dark dark:text-brand-light border border-brand/25 rounded-full px-4 py-1 text-sm font-medium uppercase tracking-widest mb-4"
                     initial={{ opacity: 0 }}
                     whileInView={{ opacity: 1 }}
                     transition={{ duration: 0.8 }}
@@ -24,7 +24,7 @@ const Workflow = ({ id }) => {
                         viewport={{ once: false, amount: 0.5 }}
                     >
                         How I{" "}
-                        <span className="bg-gradient-to-r from-orange-400 to-orange-700 text-transparent bg-clip-text">
+                        <span className="bg-gradient-to-r from-brand-dark to-brand dark:from-brand-glow dark:to-brand text-transparent bg-clip-text">
                             approach work
                         </span>
                     </motion.h2>
@@ -42,7 +42,7 @@ const Workflow = ({ id }) => {
             </div>
 
             {/* Steps */}
-            <div className="relative max-w-4xl mx-auto">
+            <div className="relative max-w-4xl mx-auto overflow-x-clip">
                 {/* Vertical line */}
                 <div className="absolute left-8 sm:left-1/2 top-0 bottom-0 w-px bg-neutral-300 -translate-x-1/2 hidden sm:block dark:bg-neutral-800" />
 
@@ -55,17 +55,17 @@ const Workflow = ({ id }) => {
                         >
                             {/* Step content */}
                             <motion.div
-                                className={`flex-1 p-6 rounded-xl border border-neutral-200 bg-white/80 hover:border-orange-500/30 transition-all duration-300 dark:border-neutral-800 dark:bg-neutral-900/50 ${index % 2 === 0
+                                className={`flex-1 p-6 rounded-xl border border-neutral-200 bg-white/80 hover:border-brand/30 transition-colors duration-300 will-change-transform dark:border-neutral-800 dark:bg-neutral-900/50 ${index % 2 === 0
                                         ? "sm:text-right sm:items-end"
                                         : "sm:text-left sm:items-start"
                                     }`}
-                                initial={{ opacity: 0, x: index % 2 === 0 ? -60 : 60 }}
+                                initial={{ opacity: 0, x: index % 2 === 0 ? -48 : 48 }}
                                 whileInView={{ opacity: 1, x: 0 }}
                                 transition={{
-                                    opacity: { duration: 1.2, ease: "easeOut" },
-                                    x: { duration: 0.8, ease: "easeOut" }
+                                    duration: 0.65,
+                                    ease: [0.22, 1, 0.36, 1],
                                 }}
-                                viewport={{ once: false, amount: 0.05 }}
+                                viewport={{ once: true, amount: 0.2 }}
                             >
                                 <span className="text-5xl font-black text-neutral-300 leading-none dark:text-neutral-800">
                                     {step.step}
@@ -79,7 +79,13 @@ const Workflow = ({ id }) => {
                             </motion.div>
 
                             {/* Center dot */}
-                            <div className="hidden sm:flex w-5 h-5 rounded-full bg-orange-500 border-4 border-white z-10 flex-shrink-0 mt-8 dark:border-neutral-950" />
+                            <motion.div
+                                className="hidden sm:flex w-5 h-5 rounded-full bg-brand border-4 border-white z-10 flex-shrink-0 mt-8 dark:border-neutral-950"
+                                initial={{ scale: 0, opacity: 0 }}
+                                whileInView={{ scale: 1, opacity: 1 }}
+                                transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
+                                viewport={{ once: true, amount: 0.2 }}
+                            />
 
                             {/* Spacer for opposite side */}
                             <div className="flex-1 hidden sm:block" />
